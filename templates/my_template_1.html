@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Template</title>
+    {{ bootstrap.load_css() }}
+    {{ bootstrap.load_js() }}
+
+</head>
+
+<body style="text-align: center;">
+    <h1>Hello!</h1>
+    <p>This is my first Flask template.</p>
+
+    <!-- Bootstrap Carousel -->
+    <div class="container mt-4">
+        <div id="carouselExampleIndicators" class="carousel slide mx-auto" style="max-width: 600px;" data-bs-ride="carousel">
+            <ol class="carousel-indicators">
+                <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></li>
+                <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></li>
+                <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></li>
+            </ol>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img class="d-block w-100" style="height: 400px; object-fit: cover;" src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fpixeljoint.com%2Ffiles%2Ficons%2Ffull%2Fsprite0001__r13992555931.png&f=1&nofb=1&ipt=f4332d46e8ed46067e6faa369c774102c7aaa1e5ef4ad2445fb62f16c7eecde4" alt="First slide">
+                </div>
+                <div class="carousel-item">
+                    <img class="d-block w-100" style="height: 400px; object-fit: cover;" src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimg2.joyreactor.com%2Fpics%2Fthumbnail%2Fpost-5751147.jpg&f=1&nofb=1&ipt=10ebb88e32e84c5f4872fa549fb99d4284031a518a87539072b13514c202fa21" alt="Second slide">
+                </div>
+                <div class="carousel-item">
+                    <img class="d-block w-100" style="height: 400px; object-fit: cover;" src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimg2.joyreactor.com%2Fpics%2Fthumbnail%2Fpost-6023666.jpg&f=1&nofb=1&ipt=7ba7cbe77f123f9a667e2a51ca630431034af8345ba200568de1a02cf1ac920b" alt="Third slide">
+                </div>
+            </div>
+            <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </a>
+            <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </a>
+        </div>
+    </div>
+</body>
+
+</html>
